@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster Pro - Online Quiz Maker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+    
+    <div class="container">
+        <!-- Header / Navigation -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>QuizMaster Pro</span>
+            </div>
+            <nav class="nav-buttons">
+                <button class="btn btn-primary" onclick="quizApp.showHome()">
+                    <i class="fas fa-home"></i> Home
+                </button>
+                <button class="btn btn-secondary" onclick="quizApp.showCreateQuiz()">
+                    <i class="fas fa-plus-circle"></i> Create Quiz
+                </button>
+                <button class="btn btn-success" onclick="quizApp.showTakeQuiz()">
+                    <i class="fas fa-play"></i> Take Quiz
+                </button>
+            </nav>
+        </header>
+
+        <!-- Dynamic Content Area -->
+        <main id="content" class="content-area"></main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
